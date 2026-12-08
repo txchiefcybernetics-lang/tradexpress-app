@@ -1,3 +1,8 @@
 database.db 
 node_modules/ 
 Downloads/ 
+
+.next/
+backups/
+*.tar.gz
+*.db
